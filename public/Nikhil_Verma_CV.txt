@@ -1,0 +1,15 @@
+Nikhil Verma
+PhD Research Scholar | Combustion and Propulsion
+Department of Mechanical Engineering
+Indian Institute of Science, Bangalore
+
+Research interests:
+- Hydrogen combustion
+- Trapped vortex combustors
+- Turbulent reacting flows
+- Lean blowout and rich blowout
+- Optical diagnostics
+- CFD and LES
+- Propulsion and solid rocket motor modelling
+
+This placeholder CV file can be replaced with a final PDF at public/Nikhil_Verma_CV.pdf.
